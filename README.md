@@ -37,9 +37,6 @@ It also highlights free assets you haven't claimed yet with a green border and "
 
 ## Installation
 
-### Chrome Web Store
-
-*(Coming soon)*
 
 ### Manual Installation (Developer Mode)
 
