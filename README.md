@@ -45,7 +45,7 @@ It also highlights free assets you haven't claimed yet with a green border and "
 
 1. Download this repository (Code → Download ZIP) and extract it, or clone:
    ```bash
-   git clone https://github.com/softrealms/fab-asset-filter-v1.0.0.git
+   git clone https://github.com/softrealms/fab-asset-filter-v1.0.git
    ```
 
 2. Load in Chrome:
@@ -197,7 +197,7 @@ Contributions are welcome! Here's how:
 
 ### Reporting Bugs
 
-Open an [issue](https://github.com/YOUR_USERNAME/fab-filter/issues) with:
+Open an [issue](https://github.com/softrealms/fab-asset-filter-v1.0/issues) with:
 - Browser version
 - Extension version
 - Steps to reproduce
